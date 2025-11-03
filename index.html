@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery with Download</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .image-container {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 400px; /* Adjust max-width as needed */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+
+        .button-group a {
+            display: inline-block;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-btn {
+            background-color: #4CAF50; /* Green */
+            color: white;
+            border: 1px solid #4CAF50;
+        }
+
+        .download-btn:hover {
+            background-color: #45a049;
+        }
+
+        .fullscreen-btn {
+            background-color: #008CBA; /* Blue */
+            color: white;
+            border: 1px solid #008CBA;
+        }
+
+        .fullscreen-btn:hover {
+            background-color: #007bb5;
+        }
+
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🖼️ Image Gallery</h1>
+    <hr>
+
+    <div class="image-container">
+        <h3>Image 1</h3>
+        <img src="https://i.ibb.co/Kj6khHMF/Picsart-25-11-03-15-38-22-119.png" alt="Image 1 Description">
+        
+        <div class="button-group">
+            <a href="https://ibb.co/Y72MQGzp" target="_blank" class="fullscreen-btn">View Full Screen</a>
+            
+            <a href="https://i.ibb.co/Kj6khHMF/Picsart-25-11-03-15-38-22-119.png" download="Image_1" class="download-btn">Download</a>
+        </div>
+    </div>
+
+    <div class="image-container">
+        <h3>Image 2</h3>
+        <img src="https://i.ibb.co/fYjk5nSn/1762163917776.png" alt="Image 2 Description">
+        
+        <div class="button-group">
+            <a href="https://ibb.co/kgN4f9y9" target="_blank" class="fullscreen-btn">View Full Screen</a>
+            
+            <a href="https://i.ibb.co/fYjk5nSn/1762163917776.png" download="Image_2" class="download-btn">Download</a>
+        </div>
+    </div>
+
+    <div class="image-container">
+        <h3>Image 3</h3>
+        <img src="https://i.ibb.co/0yfNB9KS/Screenshot-20251103-145804.jpg" alt="Image 3 Description">
+        
+        <div class="button-group">
+            <a href="https://ibb.co/4RjysS2G" target="_blank" class="fullscreen-btn">View Full Screen</a>
+            
+            <a href="https://i.ibb.co/0yfNB9KS/Screenshot-20251103-145804.jpg" download="Image_3" class="download-btn">Download</a>
+        </div>
+    </div>
+
+</body>
+</html>
